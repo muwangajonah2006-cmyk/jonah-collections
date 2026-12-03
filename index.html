@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f3ed">
   <meta name="description" content="Shop men's and women's suits, statement styles, and shoes at Jonah Collections in Kampala. Explore the collection and book a fitting.">
-    <meta name="google-site-verification" content="lG8ZJjEbeAWQibzmJMoYFrD80j6cCfv4y52n1yKqYhM">
+  <meta name="google-site-verification" content="lG8ZJjEbeAWQibzmJMoYFrD80j6cCfv4y52n1yKqYhM">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="JONAH COLLECTIONS">
   <meta property="og:title" content="JONAH COLLECTIONS — Suits and Shoes in Kampala">
@@ -308,6 +308,80 @@
     .suit-display.olive { --suit: #68704a; --lapel: #7d865b; }
     .suit-display.rose { --suit: #b87779; --lapel: #ca9293; }
     .suit-display.black { --suit: #242426; --lapel: #39393c; }
+    .suit-display {
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .suit-display::before,
+    .suit-display::after,
+    .suit-display .dummy-head,
+    .suit-display .dummy-neck {
+      display: none;
+    }
+    #collection .product-card:nth-child(5n + 1) .suit-display,
+    #gentle-suits .product-card:nth-child(5n + 1) .suit-display {
+      background-image: url("outfits/outfit-03.jpg");
+    }
+    #collection .product-card:nth-child(5n + 2) .suit-display,
+    #gentle-suits .product-card:nth-child(5n + 2) .suit-display {
+      background-image: url("outfits/outfit-01.jpg");
+    }
+    #collection .product-card:nth-child(5n + 3) .suit-display,
+    #gentle-suits .product-card:nth-child(5n + 3) .suit-display {
+      background-image: url("outfits/outfit-11.jpg");
+    }
+    #collection .product-card:nth-child(5n + 4) .suit-display,
+    #gentle-suits .product-card:nth-child(5n + 4) .suit-display {
+      background-image: url("outfits/outfit-09.jpg");
+    }
+    #collection .product-card:nth-child(5n) .suit-display,
+    #gentle-suits .product-card:nth-child(5n) .suit-display {
+      background-image: url("outfits/outfit-02.jpg");
+    }
+    #swag-suits .product-card:nth-child(4n + 1) .suit-display { background-image: url("outfits/outfit-09.jpg"); }
+    #swag-suits .product-card:nth-child(4n + 2) .suit-display { background-image: url("outfits/outfit-02.jpg"); }
+    #swag-suits .product-card:nth-child(4n + 3) .suit-display { background-image: url("outfits/outfit-03.jpg"); }
+    #swag-suits .product-card:nth-child(4n) .suit-display { background-image: url("outfits/outfit-11.jpg"); }
+    #swag-suits .product-image::after {
+      content: "";
+      position: absolute;
+      z-index: 1;
+      top: 34%;
+      left: 40%;
+      width: 20%;
+      height: 25%;
+      pointer-events: none;
+      transform: rotate(-8deg);
+    }
+    #swag-suits .product-card:nth-child(odd) .product-image::after {
+      border: 1px solid rgba(255, 255, 255, .75);
+      background:
+        repeating-linear-gradient(45deg, rgba(255,255,255,.88) 0 1px, transparent 1px 9px),
+        repeating-linear-gradient(-45deg, rgba(202,225,238,.8) 0 1px, transparent 1px 9px),
+        linear-gradient(135deg, rgba(255,255,255,.92), rgba(125,155,174,.55) 34%, rgba(255,255,255,.9) 53%, rgba(124,147,160,.65) 72%, rgba(255,255,255,.92));
+      background-size: 9px 9px, 9px 9px, auto;
+      clip-path: polygon(50% 0, 100% 18%, 83% 100%, 17% 100%, 0 18%);
+      filter: drop-shadow(0 0 7px rgba(255, 255, 255, .85));
+      mix-blend-mode: screen;
+    }
+    #swag-suits .product-card:nth-child(even) .product-image::after {
+      background:
+        radial-gradient(circle, #fff 0 1px, #f8da7a 1.4px 2px, transparent 2.5px) 0 0 / 9px 9px,
+        radial-gradient(circle, #fff 0 1px, #fff2bd 1.4px 2px, transparent 2.5px) 4px 4px / 9px 9px;
+      clip-path: polygon(50% 0, 100% 18%, 83% 100%, 17% 100%, 0 18%);
+      filter: drop-shadow(0 0 5px rgba(255, 235, 156, .95));
+      animation: bead-shimmer 1.8s ease-in-out infinite alternate;
+      mix-blend-mode: screen;
+    }
+    #swag-suits .product-tag { z-index: 2; }
+    @keyframes bead-shimmer {
+      from { opacity: .68; filter: brightness(1) drop-shadow(0 0 3px rgba(255, 235, 156, .7)); }
+      to { opacity: 1; filter: brightness(1.45) drop-shadow(0 0 9px rgba(255, 235, 156, 1)); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #swag-suits .product-card:nth-child(even) .product-image::after { animation: none; }
+    }
     .dummy-head {
       position: absolute;
       z-index: 4;
@@ -652,7 +726,7 @@
       <div class="product-grid">
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display midnight" role="img" aria-label="Midnight blue tuxedo on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display midnight" role="img" aria-label="Midnight blue tuxedo on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Bestseller</span>
           </div>
           <div class="product-info">
@@ -662,7 +736,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display camel" role="img" aria-label="Camel double-breasted suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display camel" role="img" aria-label="Camel double-breasted suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">New season</span>
           </div>
           <div class="product-info">
@@ -672,7 +746,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display charcoal" role="img" aria-label="Bespoke charcoal suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display charcoal" role="img" aria-label="Bespoke charcoal suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Customer favorite</span>
           </div>
           <div class="product-info">
@@ -682,7 +756,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display emerald" role="img" aria-label="Signature emerald suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display emerald" role="img" aria-label="Signature emerald suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Premium</span>
           </div>
           <div class="product-info">
@@ -692,7 +766,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display navy" role="img" aria-label="Imperial navy suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display navy" role="img" aria-label="Imperial navy suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Premium</span>
           </div>
           <div class="product-info">
@@ -702,7 +776,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display burgundy" role="img" aria-label="Burgundy dinner suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display burgundy" role="img" aria-label="Burgundy dinner suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Premium</span>
           </div>
           <div class="product-info">
@@ -712,7 +786,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display ivory" role="img" aria-label="Ivory dinner jacket on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display ivory" role="img" aria-label="Ivory dinner jacket on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Premium</span>
           </div>
           <div class="product-info">
@@ -722,7 +796,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display camel" role="img" aria-label="Camel wedding suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display camel" role="img" aria-label="Camel wedding suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Premium</span>
           </div>
           <div class="product-info">
@@ -732,7 +806,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display charcoal" role="img" aria-label="Charcoal gentleman suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display charcoal" role="img" aria-label="Charcoal gentleman suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Premium</span>
           </div>
           <div class="product-info">
@@ -742,7 +816,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display emerald" role="img" aria-label="Emerald evening suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display emerald" role="img" aria-label="Emerald evening suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Premium</span>
           </div>
           <div class="product-info">
@@ -752,7 +826,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display burgundy" role="img" aria-label="Prestige burgundy suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display burgundy" role="img" aria-label="Prestige burgundy suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Premium</span>
           </div>
           <div class="product-info">
@@ -762,7 +836,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display midnight" role="img" aria-label="Midnight wool suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display midnight" role="img" aria-label="Midnight wool suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Premium</span>
           </div>
           <div class="product-info">
@@ -772,7 +846,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display ivory" role="img" aria-label="Ivory special edition suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display ivory" role="img" aria-label="Ivory special edition suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Premium</span>
           </div>
           <div class="product-info">
@@ -782,7 +856,7 @@
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display midnight" role="img" aria-label="Formal black-tie tuxedo on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display midnight" role="img" aria-label="Formal black-tie tuxedo on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Premium</span>
           </div>
           <div class="product-info">
@@ -804,59 +878,59 @@
       <div class="product-grid swag-grid">
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display red" role="img" aria-label="Red statement suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display red" role="img" aria-label="Red statement suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Street premium</span>
           </div>
-          <div class="product-info"><div><h3>The Red Statement</h3><p>Scarlet velvet · Peak lapel</p></div><p class="price">UGX 1,480,000</p></div>
+          <div class="product-info"><div><h3>The Red Statement</h3><p>Mirror-work lapel · Scarlet velvet</p></div><p class="price">UGX 1,480,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display royal-blue" role="img" aria-label="Royal blue suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display royal-blue" role="img" aria-label="Royal blue suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Street premium</span>
           </div>
-          <div class="product-info"><div><h3>The Royal Blue Flash</h3><p>Royal blue · Satin trim</p></div><p class="price">UGX 1,420,000</p></div>
+          <div class="product-info"><div><h3>The Royal Blue Flash</h3><p>Bright beadwork · Satin trim</p></div><p class="price">UGX 1,420,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display purple" role="img" aria-label="Purple luxury suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display purple" role="img" aria-label="Purple luxury suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Limited</span>
           </div>
-          <div class="product-info"><div><h3>The Purple Vision</h3><p>Deep purple · Double peak</p></div><p class="price">UGX 1,680,000</p></div>
+          <div class="product-info"><div><h3>The Purple Vision</h3><p>Reflective mirror accents · Double peak</p></div><p class="price">UGX 1,680,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display teal" role="img" aria-label="Teal fashion suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display teal" role="img" aria-label="Teal fashion suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Limited</span>
           </div>
-          <div class="product-info"><div><h3>The Teal Energy</h3><p>Rich teal · Modern slim</p></div><p class="price">UGX 1,520,000</p></div>
+          <div class="product-info"><div><h3>The Teal Energy</h3><p>Shining bead details · Modern slim</p></div><p class="price">UGX 1,520,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display sky" role="img" aria-label="Sky blue event suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display sky" role="img" aria-label="Sky blue event suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Event exclusive</span>
           </div>
-          <div class="product-info"><div><h3>The Sky High</h3><p>Powder blue · Ivory shirt</p></div><p class="price">UGX 1,390,000</p></div>
+          <div class="product-info"><div><h3>The Sky High</h3><p>Mirror-work details · Powder blue</p></div><p class="price">UGX 1,390,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display olive" role="img" aria-label="Olive fashion suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display olive" role="img" aria-label="Olive fashion suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Event exclusive</span>
           </div>
-          <div class="product-info"><div><h3>The Olive Icon</h3><p>Olive wool · Gold details</p></div><p class="price">UGX 1,460,000</p></div>
+          <div class="product-info"><div><h3>The Olive Icon</h3><p>Glittering beadwork · Gold details</p></div><p class="price">UGX 1,460,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display rose" role="img" aria-label="Rose fashion suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display rose" role="img" aria-label="Rose fashion suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">New drop</span>
           </div>
-          <div class="product-info"><div><h3>The Rose Gold</h3><p>Rose pink · Satin lapel</p></div><p class="price">UGX 1,540,000</p></div>
+          <div class="product-info"><div><h3>The Rose Gold</h3><p>Mirror accent lapel · Rose pink</p></div><p class="price">UGX 1,540,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display black" role="img" aria-label="Black evening suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display black" role="img" aria-label="Black evening suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">New drop</span>
           </div>
-          <div class="product-info"><div><h3>The Noir Swagger</h3><p>Black velvet · Crystal accent</p></div><p class="price">UGX 1,750,000</p></div>
+          <div class="product-info"><div><h3>The Noir Swagger</h3><p>Shimmering beadwork · Black velvet</p></div><p class="price">UGX 1,750,000</p></div>
         </article>
       </div>
     </section>
@@ -872,56 +946,56 @@
       <div class="product-grid gentle-grid">
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display sky" role="img" aria-label="Gentle powder blue suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display sky" role="img" aria-label="Gentle powder blue suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Soft blue</span>
           </div>
           <div class="product-info"><div><h3>The Powder Blue Gentle</h3><p>Soft wool · Single breasted</p></div><p class="price">UGX 820,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display olive" role="img" aria-label="Gentle olive suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display olive" role="img" aria-label="Gentle olive suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Natural tone</span>
           </div>
           <div class="product-info"><div><h3>The Quiet Olive</h3><p>Textured wool · Classic cut</p></div><p class="price">UGX 860,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display burgundy" role="img" aria-label="Gentle warm burgundy suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display burgundy" role="img" aria-label="Gentle warm burgundy suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Warm burgundy</span>
           </div>
           <div class="product-info"><div><h3>The Warm Burgundy</h3><p>Fine wool · Soft shoulder</p></div><p class="price">UGX 940,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display black" role="img" aria-label="Gentle black suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display black" role="img" aria-label="Gentle black suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Classic black</span>
           </div>
           <div class="product-info"><div><h3>The Classic Black</h3><p>Midweight wool · Sharp fit</p></div><p class="price">UGX 980,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display rose" role="img" aria-label="Gentle rose suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display rose" role="img" aria-label="Gentle rose suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Wedding edit</span>
           </div>
           <div class="product-info"><div><h3>The Rose Ceremony</h3><p>Rose blend · Ceremony fit</p></div><p class="price">UGX 1,120,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display navy" role="img" aria-label="Gentle navy suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display navy" role="img" aria-label="Gentle navy suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Office classic</span>
           </div>
           <div class="product-info"><div><h3>The Everyday Navy</h3><p>Navy wool · Tailored comfort</p></div><p class="price">UGX 790,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display teal" role="img" aria-label="Gentle muted teal suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display teal" role="img" aria-label="Gentle muted teal suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Modern gentle</span>
           </div>
           <div class="product-info"><div><h3>The Muted Teal</h3><p>Soft teal · Modern tailoring</p></div><p class="price">UGX 890,000</p></div>
         </article>
         <article class="product-card">
           <div class="product-image">
-            <div class="suit-display purple" role="img" aria-label="Gentle mauve suit on a mannequin"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
+            <div class="suit-display purple" role="img" aria-label="Gentle mauve suit on a model"><span class="dummy-head"></span><span class="dummy-neck"></span></div>
             <span class="product-tag">Limited gentle</span>
           </div>
           <div class="product-info"><div><h3>The Soft Mauve</h3><p>Mauve wool · Evening finish</p></div><p class="price">UGX 1,050,000</p></div>
