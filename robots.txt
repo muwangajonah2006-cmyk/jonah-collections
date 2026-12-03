@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muwangajonah2006-cmyk.github.io/jonah-collections/sitemap.xml

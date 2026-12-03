@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3efe6">
+  <meta name="description" content="Step inside the Jonah Collections atelier: a Kampala tailoring studio, curated suit showroom, and made-to-measure workshop.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JONAH COLLECTIONS">
+  <meta property="og:title" content="Our Atelier — JONAH COLLECTIONS">
+  <meta property="og:description" content="Explore the Jonah Collections showroom and Kampala tailoring studio.">
+  <meta property="og:url" content="https://muwangajonah2006-cmyk.github.io/jonah-collections/atelier.html">
+  <link rel="canonical" href="https://muwangajonah2006-cmyk.github.io/jonah-collections/atelier.html">
+  <title>Our Atelier — JONAH COLLECTIONS</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ClothingStore",
+      "name": "JONAH COLLECTIONS",
+      "description": "Suit, tailoring, and footwear store in Kampala, Uganda.",
+      "email": "muwangajonah2006@gmail.com",
+      "telephone": ["+256746579093", "+256757461300"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Opposite Ham Building",
+        "addressLocality": "Kampala",
+        "addressCountry": "UG"
+      }
+    }
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1d2925;
+      --muted: #647069;
+      --paper: #f3efe6;
+      --green: #30483d;
+      --gold: #b68b53;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); }
+    a { color: inherit; text-decoration: none; }
+    .announcement {
+      padding: 11px 20px;
+      color: #fff;
+      background: var(--green);
+      text-align: center;
+      font-size: 10px;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 22px 7%;
+      background: var(--paper);
+    }
+    .brand {
+      font: 700 25px Georgia, "Times New Roman", serif;
+      letter-spacing: .045em;
+    }
+    nav { display: flex; align-items: center; gap: 28px; }
+    nav a, .nav-button {
+      font-size: 10px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    nav a:hover { color: #8d6a3d; }
+    .nav-button {
+      padding: 12px 17px;
+      color: white;
+      background: var(--green);
+    }
+    .hero {
+      padding: 72px 7% 84px;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 70%, rgba(196, 173, 135, .23), transparent 55%),
+        linear-gradient(145deg, #f3efe6, #e8e1d4);
+    }
+    .hero-heading {
+      max-width: 760px;
+      margin: 0 auto 38px;
+      text-align: center;
+    }
+    .eyebrow {
+      margin: 0 0 15px;
+      color: #886b46;
+      font-size: 10px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    h1, h2, p { margin-top: 0; }
+    h1, h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      letter-spacing: -.035em;
+    }
+    h1 {
+      margin-bottom: 16px;
+      font-size: clamp(42px, 6vw, 72px);
+      line-height: 1.02;
+    }
+    .hero-heading > p:last-child {
+      max-width: 600px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+    .building-frame {
+      max-width: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+      border: 10px solid rgba(255,255,255,.62);
+      background: #d7d0c3;
+      box-shadow: 0 30px 75px rgba(49, 56, 48, .18);
+    }
+    .building-art { display: block; width: 100%; height: auto; }
+    .story {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 64px;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 100px 7%;
+    }
+    .story h2 {
+      max-width: 470px;
+      margin-bottom: 18px;
+      font-size: clamp(36px, 4vw, 53px);
+      line-height: 1.08;
+    }
+    .story-copy > p:not(.eyebrow) {
+      max-width: 470px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.9;
+    }
+    .atelier-details {
+      display: grid;
+      gap: 12px;
+      margin-top: 27px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .atelier-details strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--ink);
+      font-size: 10px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .workshop-card {
+      overflow: hidden;
+      border: 8px solid white;
+      background: #d7cbbc;
+      box-shadow: 0 22px 54px rgba(49,56,48,.13);
+    }
+    .workshop-art { display: block; width: 100%; height: auto; }
+    .craft-values {
+      padding: 80px 7%;
+      color: #fff;
+      background: var(--green);
+      text-align: center;
+    }
+    .craft-values .eyebrow { color: #dfc79e; }
+    .craft-values h2 {
+      margin-bottom: 14px;
+      font-size: clamp(35px, 4.5vw, 52px);
+    }
+    .craft-values > p:not(.eyebrow) {
+      max-width: 620px;
+      margin: 0 auto 28px;
+      color: #e2e8e3;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      padding: 0 22px;
+      border: 1px solid #e6d9c2;
+      color: white;
+      font-size: 10px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      transition: background .2s ease, color .2s ease;
+    }
+    .button:hover { color: var(--green); background: white; }
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 24px 7%;
+      color: var(--muted);
+      font-size: 11px;
+    }
+    footer a { text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 760px) {
+      header { align-items: flex-start; flex-direction: column; padding: 20px 6%; }
+      nav { flex-wrap: wrap; gap: 14px 20px; }
+      .hero { padding: 55px 5% 62px; }
+      .building-frame { border-width: 5px; }
+      .story { grid-template-columns: 1fr; gap: 35px; padding: 68px 7%; }
+      .story-copy { order: 0; }
+      .workshop-card { order: 1; }
+      footer { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="announcement">JONAH COLLECTIONS · KAMPALA · MADE WITH CARE</div>
+  <header>
+    <a class="brand" href="index.html">JONAH COLLECTIONS</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#collection">Men's suits</a>
+      <a href="index.html#gentle-suits">Gentle suits</a>
+      <a href="index.html#shoes">Shoes</a>
+      <a class="nav-button" href="index.html">Shop collection</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-heading">
+        <p class="eyebrow">A closer look at where style is made</p>
+        <h1>Welcome to our atelier.</h1>
+        <p>Discover the Jonah Collections showroom and tailoring studio: a welcoming place to find your next look, explore fine fabrics, and see thoughtful craft in action.</p>
+      </div>
+      <div class="building-frame">
+        <svg class="building-art" viewBox="0 0 1200 700" role="img" aria-labelledby="building-title building-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="building-title">Jonah Collections showroom and tailoring studio</title>
+          <desc id="building-desc">An illustrated Kampala fashion store with Jonah Collections on the sign, elegant suits in the showroom, and a tailoring workshop with sewing machines visible inside.</desc>
+          <defs>
+            <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dfe8e3"/><stop offset="1" stop-color="#f0e8d8"/></linearGradient>
+            <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f0e7d7"/><stop offset="1" stop-color="#d3c5ae"/></linearGradient>
+            <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#789187"/><stop offset="1" stop-color="#314d45"/></linearGradient>
+            <linearGradient id="gold" x2="1"><stop stop-color="#a9793e"/><stop offset=".5" stop-color="#e0bf83"/><stop offset="1" stop-color="#9f713c"/></linearGradient>
+            <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#3d4039" flood-opacity=".22"/></filter>
+          </defs>
+          <rect width="1200" height="700" fill="url(#sky)"/>
+          <circle cx="1020" cy="92" r="44" fill="#ead3a7" opacity=".8"/>
+          <path d="M0 475 Q175 355 350 465 T700 455 T1200 435 V700 H0Z" fill="#8f9b7d"/>
+          <path d="M0 545 Q170 470 370 550 T790 530 T1200 520 V700 H0Z" fill="#71836c"/>
+          <path d="M66 660 L1120 660 L1080 230 L106 230Z" fill="url(#wall)" filter="url(#shadow)"/>
+          <path d="M48 245 L600 103 L1152 245Z" fill="#334a3f"/>
+          <path d="M84 237 L600 113 L1116 237Z" fill="#405c4c"/>
+          <path d="M80 246 H1120 V283 H80Z" fill="url(#gold)"/>
+          <rect x="352" y="156" width="496" height="75" rx="5" fill="#20362e" stroke="#d4b377" stroke-width="3"/>
+          <text x="600" y="187" text-anchor="middle" fill="#e1c28e" font-size="16" letter-spacing="7" font-family="Arial,sans-serif">JONAH</text>
+          <text x="600" y="216" text-anchor="middle" fill="#fffaf0" font-size="25" letter-spacing="4" font-family="Georgia,serif">COLLECTIONS</text>
+          <text x="600" y="273" text-anchor="middle" fill="#31453b" font-size="12" letter-spacing="5" font-family="Arial,sans-serif">TAILORING · STYLE · CONFIDENCE</text>
+          <rect x="118" y="304" width="290" height="300" fill="#273c35" stroke="#faf5e8" stroke-width="10"/>
+          <rect x="130" y="316" width="266" height="276" fill="url(#glass)"/>
+          <path d="M132 496 H394" stroke="#e0cfac" stroke-width="5"/>
+          <text x="263" y="348" text-anchor="middle" fill="#f3dfb9" font-size="12" letter-spacing="3" font-family="Arial,sans-serif">THE SHOWROOM</text>
+          <g transform="translate(155 367)">
+            <path d="M37 0 Q50 -16 63 0 L77 20 L69 35 L65 100 H9 L5 35 L-3 20Z" fill="#e4dfd4"/>
+            <path d="M37 0 L26 19 L38 37 L50 19Z" fill="#263c35"/>
+            <path d="M10 26 L1 36 L7 94 H29 L34 46Z" fill="#20334a"/>
+            <path d="M64 26 L73 36 L67 94 H45 L40 46Z" fill="#20334a"/>
+          </g>
+          <g transform="translate(280 367)">
+            <path d="M37 0 Q50 -16 63 0 L77 20 L69 35 L65 100 H9 L5 35 L-3 20Z" fill="#e4dfd4"/>
+            <path d="M37 0 L26 19 L38 37 L50 19Z" fill="#f3eee1"/>
+            <path d="M10 26 L1 36 L7 94 H29 L34 46Z" fill="#85503b"/>
+            <path d="M64 26 L73 36 L67 94 H45 L40 46Z" fill="#85503b"/>
+          </g>
+          <path d="M158 553 H371" stroke="#d2bd93" stroke-width="5"/>
+          <rect x="446" y="304" width="338" height="300" fill="#263a34" stroke="#faf5e8" stroke-width="10"/>
+          <rect x="459" y="317" width="312" height="275" fill="#e9ddc9"/>
+          <rect x="459" y="317" width="312" height="42" fill="#5b6955"/>
+          <text x="615" y="344" text-anchor="middle" fill="#f4ead8" font-size="12" letter-spacing="3" font-family="Arial,sans-serif">MADE TO MEASURE</text>
+          <rect x="475" y="377" width="132" height="195" rx="2" fill="#c6b59b"/>
+          <path d="M490 403 H592 M490 423 H592" stroke="#9e8d74" stroke-width="4"/>
+          <path d="M500 399 L520 397 L527 411 L521 464 H494 L489 411Z" fill="#25364b"/>
+          <path d="M539 399 L559 397 L566 411 L560 464 H533 L528 411Z" fill="#7e3e49"/>
+          <path d="M578 399 L595 397 L601 411 L596 464 H570 L567 411Z" fill="#314e3e"/>
+          <text x="541" y="548" text-anchor="middle" fill="#38483c" font-size="10" letter-spacing="2" font-family="Arial,sans-serif">FABRIC & FIT</text>
+          <rect x="625" y="375" width="131" height="198" rx="3" fill="#b9a789"/>
+          <path d="M639 397 H742 M639 416 H742" stroke="#948168" stroke-width="4"/>
+          <path d="M648 392 L666 391 L674 405 L668 458 H643 L639 405Z" fill="#273b56"/>
+          <path d="M690 392 L709 391 L717 405 L711 458 H685 L681 405Z" fill="#94704a"/>
+          <path d="M732 392 L747 391 L753 405 L749 458 H724 L721 405Z" fill="#4a4948"/>
+          <path d="M639 480 H743" stroke="#8f7e64" stroke-width="3"/>
+          <text x="690" y="548" text-anchor="middle" fill="#38483c" font-size="10" letter-spacing="2" font-family="Arial,sans-serif">SIGNATURE LOOKS</text>
+          <rect x="826" y="304" width="248" height="300" fill="#263a34" stroke="#faf5e8" stroke-width="10"/>
+          <rect x="839" y="317" width="222" height="275" fill="#d9c9ad"/>
+          <rect x="839" y="317" width="222" height="42" fill="#5b6955"/>
+          <text x="950" y="344" text-anchor="middle" fill="#f4ead8" font-size="11" letter-spacing="2" font-family="Arial,sans-serif">TAILORING ROOM</text>
+          <rect x="856" y="471" width="184" height="22" rx="3" fill="#826d52"/>
+          <path d="M873 493 V561 M1023 493 V561" stroke="#6b5945" stroke-width="8"/>
+          <g transform="translate(861 394)">
+            <path d="M0 48 H99 L88 63 H15Z" fill="#263d38"/>
+            <path d="M24 46 V25 Q24 7 47 7 H74 Q88 7 91 24 L96 46Z" fill="#f0e9da" stroke="#33483f" stroke-width="4"/>
+            <path d="M69 8 V-4 H85 V7" fill="none" stroke="#33483f" stroke-width="4"/>
+            <circle cx="43" cy="69" r="10" fill="#33483f"/>
+            <circle cx="80" cy="69" r="10" fill="#33483f"/>
+            <path d="M52 23 L66 24 L58 44 H43Z" fill="#b18c59"/>
+            <path d="M45 6 Q56 -12 66 6" fill="none" stroke="#33483f" stroke-width="3"/>
+          </g>
+          <g transform="translate(947 403) scale(.72)">
+            <path d="M0 48 H99 L88 63 H15Z" fill="#263d38"/>
+            <path d="M24 46 V25 Q24 7 47 7 H74 Q88 7 91 24 L96 46Z" fill="#f0e9da" stroke="#33483f" stroke-width="4"/>
+            <path d="M69 8 V-4 H85 V7" fill="none" stroke="#33483f" stroke-width="4"/>
+            <circle cx="43" cy="69" r="10" fill="#33483f"/>
+            <circle cx="80" cy="69" r="10" fill="#33483f"/>
+            <path d="M52 23 L66 24 L58 44 H43Z" fill="#b18c59"/>
+          </g>
+          <rect x="1092" y="304" width="31" height="300" fill="#b59564"/>
+          <circle cx="1111" cy="466" r="5" fill="#f0d7a2"/>
+          <path d="M46 608 H1150 V654 H46Z" fill="#746651"/>
+          <path d="M46 654 H1150 V681 H46Z" fill="#39483d"/>
+          <path d="M77 681 H1117" stroke="#d4b377" stroke-width="4"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="story">
+      <div class="story-copy">
+        <p class="eyebrow">More than a showroom</p>
+        <h2>Find your fit. See the craft.</h2>
+        <p>Our atelier brings together a carefully selected suit collection and the hands-on work behind a great fit. Browse finished looks, compare fabrics, and let our team help you choose the right style for your occasion.</p>
+        <div class="atelier-details">
+          <div><strong>Visit our studio</strong>Kampala, opposite Ham Building</div>
+          <div><strong>Made for you</strong>Personal fittings, alterations, and occasion styling</div>
+        </div>
+      </div>
+      <div class="workshop-card">
+        <svg class="workshop-art" viewBox="0 0 700 480" role="img" aria-labelledby="workshop-title workshop-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="workshop-title">Inside the Jonah Collections tailoring workshop</title>
+          <desc id="workshop-desc">A warm tailoring room with suit fabrics, two sewing machines, scissors, and a tailored jacket displayed on a hanger.</desc>
+          <defs>
+            <linearGradient id="room" x2="0" y2="1"><stop stop-color="#e9dfce"/><stop offset="1" stop-color="#c5b49b"/></linearGradient>
+            <linearGradient id="table" x2="0" y2="1"><stop stop-color="#71553c"/><stop offset="1" stop-color="#4f3d2c"/></linearGradient>
+          </defs>
+          <rect width="700" height="480" fill="url(#room)"/>
+          <path d="M0 355 H700 V480 H0Z" fill="#99866d"/>
+          <rect x="38" y="42" width="180" height="221" fill="#f4ead7" stroke="#87765e" stroke-width="8"/>
+          <path d="M57 70 H199 M57 91 H199" stroke="#b09b7d" stroke-width="5"/>
+          <path d="M69 67 L91 66 L98 81 L92 226 H64 L59 81Z" fill="#20334a"/>
+          <path d="M119 67 L141 66 L148 81 L142 226 H114 L109 81Z" fill="#804153"/>
+          <path d="M169 67 L191 66 L198 81 L192 226 H164 L159 81Z" fill="#375743"/>
+          <path d="M58 242 H200" stroke="#806d54" stroke-width="4"/>
+          <text x="128" y="286" text-anchor="middle" fill="#534736" font-size="11" letter-spacing="2" font-family="Arial,sans-serif">SELECTED CLOTH</text>
+          <rect x="275" y="48" width="380" height="210" fill="#d2c0a3" stroke="#8e7c63" stroke-width="7"/>
+          <path d="M292 76 H637 M292 98 H637" stroke="#aa9577" stroke-width="4"/>
+          <path d="M310 72 L339 71 L348 88 L341 225 H306 L299 88Z" fill="#26384e"/>
+          <path d="M363 72 L392 71 L401 88 L394 225 H359 L352 88Z" fill="#a07750"/>
+          <path d="M416 72 L445 71 L454 88 L447 225 H412 L405 88Z" fill="#385948"/>
+          <path d="M469 72 L498 71 L507 88 L500 225 H465 L458 88Z" fill="#7d3848"/>
+          <path d="M522 72 L551 71 L560 88 L553 225 H518 L511 88Z" fill="#4b4c4c"/>
+          <path d="M575 72 L604 71 L613 88 L606 225 H571 L564 88Z" fill="#d5c6a9"/>
+          <path d="M287 275 H657" stroke="#836f53" stroke-width="6"/>
+          <path d="M104 351 H656 V375 H104Z" fill="url(#table)"/>
+          <path d="M134 375 V467 M625 375 V467" stroke="#51402e" stroke-width="13"/>
+          <path d="M189 342 H330 L314 365 H207Z" fill="#263d38"/>
+          <path d="M222 340 V310 Q222 285 250 285 H286 Q307 285 312 307 L320 340Z" fill="#f3ecdc" stroke="#354a41" stroke-width="5"/>
+          <path d="M279 286 V267 H300 V287" fill="none" stroke="#354a41" stroke-width="5"/>
+          <circle cx="244" cy="370" r="12" fill="#354a41"/><circle cx="292" cy="370" r="12" fill="#354a41"/>
+          <path d="M258 304 L279 306 L267 337 H246Z" fill="#b68b53"/>
+          <path d="M417 347 H550 L537 365 H430Z" fill="#263d38"/>
+          <path d="M439 345 V318 Q439 296 465 296 H497 Q518 296 523 316 L531 345Z" fill="#efe9dc" stroke="#354a41" stroke-width="5"/>
+          <path d="M491 297 V278 H511 V298" fill="none" stroke="#354a41" stroke-width="5"/>
+          <circle cx="458" cy="369" r="12" fill="#354a41"/><circle cx="508" cy="369" r="12" fill="#354a41"/>
+          <path d="M475 314 L493 315 L484 342 H464Z" fill="#b68b53"/>
+          <path d="M352 322 L365 309 L378 322 L365 335Z" fill="#d2b579" stroke="#705a3b" stroke-width="3"/>
+          <path d="M359 316 L382 300" stroke="#705a3b" stroke-width="4"/>
+          <path d="M357 337 L385 355" stroke="#705a3b" stroke-width="4"/>
+          <text x="350" y="441" text-anchor="middle" fill="#f4ead8" font-size="13" letter-spacing="3" font-family="Arial,sans-serif">MEASURED · CUT · CRAFTED</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="craft-values">
+      <p class="eyebrow">Your style, made personal</p>
+      <h2>Come in. Find your signature look.</h2>
+      <p>From the first fitting to the final detail, we're here to make choosing a suit feel simple, personal, and memorable.</p>
+      <a class="button" href="index.html#collection">Explore the collection</a>
+    </section>
+  </main>
+  <footer>
+    <span>© 2026 JONAH COLLECTIONS · KAMPALA</span>
+    <a href="mailto:muwangajonah2006@gmail.com">Contact us to book a fitting</a>
+  </footer>
+</body>
+</html>
